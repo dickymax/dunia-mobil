@@ -1,0 +1,563 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventory Mobil | Dunia Mobil</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+<!-- ================= TOP BAR ================= -->
+
+<div class="top-bar">
+
+    <div>
+        <i class="fa-solid fa-location-dot"></i>
+        Lumajang, Jawa Timur
+    </div>
+
+    <div>
+        <i class="fa-solid fa-phone"></i>
+        (021) 123-4567
+        &nbsp;&nbsp; |
+        &nbsp;&nbsp;
+        Senin - Sabtu
+        09.00 - 20.00
+    </div>
+
+</div>
+
+<!-- ================= NAVBAR ================= -->
+
+<nav class="navbar">
+
+    <div class="logo">
+
+        <a href="index.html">
+            DUNIA MOBIL
+        </a>
+
+    </div>
+
+    <div class="nav-links">
+
+        <a href="index.html">
+            HOME
+        </a>
+
+        <a href="inventory.html"
+           class="active">
+            INVENTORY
+        </a>
+
+        <a href="financing.html">
+            FINANCING
+        </a>
+
+        <a href="about.html">
+            ABOUT US
+        </a>
+
+        <a href="contact.html">
+            CONTACT
+        </a>
+
+    </div>
+
+    <a href="preapproved.html"
+       class="btn-primary">
+
+        GET PRE-APPROVED
+
+    </a>
+
+</nav>
+
+<!-- ================= HERO INVENTORY ================= -->
+
+<section class="finance-hero">
+
+    <div class="inventory-overlay"></div>
+
+    <div class="inventory-content">
+
+        <h4>
+            TEMUKAN MOBIL IMPIANMU
+        </h4>
+
+        <h1>
+
+            Premium Car Inventory
+
+        </h1>
+
+        <p>
+
+            Jelajahi koleksi mobil baru dan bekas terbaik
+            dari berbagai merek ternama dengan harga terbaik,
+            garansi resmi, dan proses pembelian yang mudah.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#inventory"
+               class="btn-primary">
+
+                Jelajahi Mobil
+
+            </a>
+
+            <a href="contact.html"
+               class="btn-secondary">
+
+                Hubungi Sales
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- ================= INVENTORY START ================= -->
+
+<section class="inventory-page"
+<!-- ================= FILTER ================= -->
+
+<div class="inventory-filter">
+
+    <div class="filter-header">
+
+        <div>
+
+            <h2>Cari Mobil Impian Anda</h2>
+
+            <p id="totalCars">
+                Menampilkan semua kendaraan
+            </p>
+
+        </div>
+
+    </div>
+
+    <div class="filter-grid">
+
+        <!-- MAKE -->
+        <div class="filter-item">
+
+            <label>Merek</label>
+
+            <select id="make">
+
+                <option value="">Semua Merek</option>
+
+                <option value="Toyota">Toyota</option>
+
+                <option value="Honda">Honda</option>
+
+                <option value="Mitsubishi">Mitsubishi</option>
+
+                <option value="Suzuki">Suzuki</option>
+
+                <option value="Hyundai">Hyundai</option>
+
+                <option value="BMW">BMW</option>
+
+            </select>
+
+        </div>
+
+        <!-- MODEL -->
+
+        <div class="filter-item">
+
+            <label>Model</label>
+
+            <select id="model">
+
+                <option value="">Semua Model</option>
+
+                <option value="RAV4">RAV4</option>
+
+                <option value="Accord">Accord</option>
+
+                <option value="Xpander">Xpander</option>
+
+                <option value="Ertiga">Ertiga</option>
+
+                <option value="Creta">Creta</option>
+
+                <option value="X5">X5</option>
+
+            </select>
+
+        </div>
+
+        <!-- TRANSMISSION -->
+
+        <div class="filter-item">
+
+            <label>Transmisi</label>
+
+            <select id="transmission">
+
+                <option value="">Semua</option>
+
+                <option value="Automatic">Automatic</option>
+
+                <option value="Manual">Manual</option>
+
+            </select>
+
+        </div>
+
+        <!-- PRICE -->
+
+        <div class="filter-item">
+
+            <label>Harga Maksimal</label>
+
+            <select id="price">
+
+                <option value="">Semua Harga</option>
+
+                <option value="300">≤ 300 Juta</option>
+
+                <option value="400">≤ 400 Juta</option>
+
+                <option value="500">≤ 500 Juta</option>
+
+                <option value="700">≤ 700 Juta</option>
+
+                <option value="1000">≤ 1 Miliar</option>
+
+            </select>
+
+        </div>
+
+        <!-- SORT -->
+
+        <div class="filter-item">
+
+            <label>Urutkan</label>
+
+            <select id="sort">
+
+                <option value="default">Terbaru</option>
+
+                <option value="low-high">Harga Termurah</option>
+
+                <option value="high-low">Harga Termahal</option>
+
+                <option value="name">Nama A-Z</option>
+
+            </select>
+
+        </div>
+
+    </div>
+
+    <div class="filter-buttons">
+
+        <button
+            class="btn-primary"
+            id="searchBtn">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            Cari Mobil
+
+        </button>
+
+        <button
+            class="btn-secondary"
+            id="resetBtn">
+
+            <i class="fa-solid fa-rotate"></i>
+
+            Reset Filter
+
+        </button>
+
+    </div>
+
+</div>
+
+<!-- ================= GRID MOBIL ================= -->
+
+<div class="grid">
+
+    <!-- TOYOTA -->
+    <div class="card"
+        data-make="Toyota"
+        data-model="RAV4"
+        data-transmission="Automatic"
+        data-price="450">
+
+        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=80">
+
+        <div class="card-content">
+
+            <span class="badge">
+                2023
+            </span>
+
+            <h3 class="car-title">
+                Toyota RAV4 XLE
+            </h3>
+
+            <p class="car-specs">
+                🚗 SUV • Automatic • 28.120 KM
+            </p>
+
+            <div class="price">
+                Rp450.000.000
+            </div>
+
+            <div class="card-footer">
+
+                <span>
+                    ⭐ 4.9/5
+                </span>
+
+                <a href="detail.html?id=1"
+                    class="view-details">
+
+                    VIEW DETAILS →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- HONDA -->
+
+    <div class="card"
+        data-make="Honda"
+        data-model="Accord"
+        data-transmission="Automatic"
+        data-price="380">
+
+        <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=80">
+
+        <div class="card-content">
+
+            <span class="badge">
+                2022
+            </span>
+
+            <h3 class="car-title">
+
+                Honda Accord EX
+
+            </h3>
+
+            <p class="car-specs">
+
+                🚗 Sedan • Automatic • 31.540 KM
+
+            </p>
+
+            <div class="price">
+
+                Rp380.000.000
+
+            </div>
+
+            <div class="card-footer">
+
+                <span>
+
+                    ⭐ 4.8/5
+
+                </span>
+
+                <a href="detail.html?id=2"
+                class="view-details">
+
+                    VIEW DETAILS →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- MITSUBISHI -->
+
+    <div class="card"
+        data-make="Mitsubishi"
+        data-model="Xpander"
+        data-transmission="Automatic"
+        data-price="320">
+
+        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=80">
+
+        <div class="card-content">
+
+            <span class="badge">
+
+                2024
+
+            </span>
+
+            <h3 class="car-title">
+
+                Mitsubishi Xpander Ultimate
+
+            </h3>
+
+            <p class="car-specs">
+
+                🚗 MPV • Automatic • Baru
+
+            </p>
+
+            <div class="price">
+
+                Rp320.000.000
+
+            </div>
+
+            <div class="card-footer">
+
+                <span>
+
+                    ⭐ 5.0/5
+
+                </span>
+
+                <a href="detail.html?id=3"
+                class="view-details">
+
+                    VIEW DETAILS →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- BMW -->
+
+    <div class="card"
+        data-make="BMW"
+        data-model="X5"
+        data-transmission="Automatic"
+        data-price="950">
+
+        <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=80">
+
+        <div class="card-content">
+
+            <span class="badge">
+
+                2025
+
+            </span>
+
+            <h3 class="car-title">
+
+                BMW X5 M Sport
+
+            </h3>
+
+            <p class="car-specs">
+
+                🚗 SUV • Automatic • Baru
+
+            </p>
+
+            <div class="price">
+
+                Rp950.000.000
+
+            </div>
+
+            <div class="card-footer">
+
+                <span>
+
+                    ⭐ 5.0/5
+
+                </span>
+
+                <a href="detail.html?id=4"
+                class="view-details">
+
+                    VIEW DETAILS →
+
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+<!-- ================= PAGINATION ================= -->
+
+<div class="pagination">
+
+    <a href="#" class="active">1</a>
+
+    <a href="#">2</a>
+
+    <a href="#">3</a>
+
+    <a href="#">
+        <i class="fa-solid fa-angle-right"></i>
+    </a>
+
+</div>
+
+</section>
+
+<footer>
+
+    <h3>DUNIA MOBIL</h3>
+
+    <p>Dealer mobil terpercaya di Indonesia.</p>
+
+    <p>Lumajang, Jawa Timur</p>
+
+    <p>Telepon : (021) 123-4567</p>
+
+    <hr>
+
+    <div class="footer-bottom">
+
+        © 2026 Dunia Mobil.
+
+    </div>
+
+</footer>
+
+<div class="back-top" id="backTop">
+
+    ↑
+
+</div>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</body>
+</html>

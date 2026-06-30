@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dunia Mobil | Temukan Mobil Impian Anda</title>
+
+   <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="top-bar">
+    <div>
+        <i class="fa-solid fa-location-dot"></i>
+        Lumajang, Jawa Timur
+    </div>
+
+    <div>
+        <i class="fa-solid fa-phone"></i>
+        (021) 123-4567 | Senin - Sabtu : 09.00 - 20.00
+    </div>
+</div>
+
+    <!-- ================= NAVBAR ================= -->
+    <nav class="navbar">
+
+        <div class="logo">
+            <a href="index.html">DUNIA MOBIL</a>
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html" class="active">HOME</a>
+            <a href="inventory.html">INVENTORY</a>
+            <a href="financing.html">FINANCING</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+
+        <a href="preapproved.html" class="btn-primary">
+            GET PRE-APPROVED
+        </a>
+
+    </nav>
+
+    <!-- ================= HERO ================= -->
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <h3 class="hero-subtitle">
+                KENDARAAN BERKUALITAS
+            </h3>
+
+            <h1>
+                DRIVE EXCELLENCE.<br>
+                DRIVE PRESTIGE.
+            </h1>
+
+            <p>
+                Temukan berbagai pilihan mobil baru maupun bekas
+                dengan kualitas terbaik dan harga kompetitif.
+            </p>
+
+            <a href="inventory.html" class="btn-primary">
+                BROWSE INVENTORY
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= SEARCH ================= -->
+
+    <section class="search-banner">
+
+        <select id="make">
+            <option value="">Pilih Merek</option>
+            <option value="Toyota">Toyota</option>
+            <option value="Honda">Honda</option>
+            <option value="Mitsubishi">Mitsubishi</option>
+            <option value="Suzuki">Suzuki</option>
+        </select>
+
+        <select id="model">
+            <option value="">Pilih Model</option>
+            <option value="RAV4">RAV4</option>
+            <option value="Accord">Accord</option>
+            <option value="Xpander">Xpander</option>
+            <option value="Ertiga">Ertiga</option>
+        </select>
+
+        <select id="body">
+            <option value="">Tipe Bodi</option>
+            <option value="SUV">SUV</option>
+            <option value="Sedan">Sedan</option>
+            <option value="MPV">MPV</option>
+        </select>
+
+        <select id="price">
+            <option value="">Harga Maksimal</option>
+            <option value="300">300 Juta</option>
+            <option value="400">400 Juta</option>
+            <option value="500">500 Juta</option>
+            <option value="700">700 Juta</option>
+        </select>
+
+        <button id="searchBtn">
+            SEARCH
+        </button>
+
+    </section>
+
+    <!-- ================= INVENTORY ================= -->
+
+    <section class="inventory">
+
+        <h2>SHOP OUR INVENTORY</h2>
+
+        <div class="grid">
+
+            <!-- Toyota -->
+            <div class="card"
+                data-make="Toyota"
+                data-model="RAV4"
+                data-body="SUV"
+                data-price="450">
+
+                <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=700&q=80">
+
+                <div class="card-content">
+
+                    <span class="badge">
+                        2023
+                    </span>
+
+                    <h3 class="car-title">
+                        Toyota RAV4 XLE
+                    </h3>
+
+                    <p class="car-specs">
+                        28.120 KM • Automatic • Bensin
+                    </p>
+
+                    <div class="price">
+                        Rp450.000.000
+                    </div>
+
+                    <a href="detail.html?id=1"
+                        class="view-details">
+                        VIEW DETAILS →
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Honda -->
+
+            <div class="card"
+                data-make="Honda"
+                data-model="Accord"
+                data-body="Sedan"
+                data-price="380">
+
+                <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=700&q=80">
+
+                <div class="card-content">
+
+                    <span class="badge">
+                        2022
+                    </span>
+
+                    <h3 class="car-title">
+                        Honda Accord EX
+                    </h3>
+
+                    <p class="car-specs">
+                        31.540 KM • Automatic • Bensin
+                    </p>
+
+                    <div class="price">
+                        Rp380.000.000
+                    </div>
+
+                    <a href="detail.html?id=2"
+                        class="view-details">
+                        VIEW DETAILS →
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Mitsubishi -->
+
+            <div class="card"
+                data-make="Mitsubishi"
+                data-model="Xpander"
+                data-body="MPV"
+                data-price="320">
+
+                <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=700&q=80">
+
+                <div class="card-content">
+
+                    <span class="badge">
+                        2024
+                    </span>
+
+                    <h3 class="car-title">
+                        Mitsubishi Xpander Ultimate
+                    </h3>
+
+                    <p class="car-specs">
+                        Baru • Automatic
+                    </p>
+
+                    <div class="price">
+                        Rp320.000.000
+                    </div>
+
+                    <a href="detail.html?id=3"
+                        class="view-details">
+                        VIEW DETAILS →
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Suzuki -->
+
+            <div class="card"
+                data-make="Suzuki"
+                data-model="Ertiga"
+                data-body="MPV"
+                data-price="290">
+
+                <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=80">
+
+                <div class="card-content">
+
+                    <span class="badge">
+                        2023
+                    </span>
+
+                    <h3 class="car-title">
+                        Suzuki Ertiga GX
+                    </h3>
+
+                    <p class="car-specs">
+                        8.500 KM • Manual
+                    </p>
+
+                    <div class="price">
+                        Rp290.000.000
+                    </div>
+
+                    <a href="detail.html?id=4"
+                        class="view-details">
+                        VIEW DETAILS →
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <br><br>
+
+        <a href="inventory.html" class="btn-primary">
+            LIHAT SEMUA MOBIL
+        </a>
+
+    </section>
+
+    <!-- ================= WHY CHOOSE US ================= -->
+
+    <section class="why-us">
+
+        <h2>MENGAPA MEMILIH DUNIA MOBIL?</h2>
+
+        <div class="features">
+
+            <div class="feature-box">
+                🚗
+                <h3>Mobil Berkualitas</h3>
+                <p>Semua kendaraan telah melalui inspeksi menyeluruh.</p>
+            </div>
+
+            <div class="feature-box">
+                💳
+                <h3>Pembayaran Mudah</h3>
+                <p>Tersedia cicilan hingga 7 tahun.</p>
+            </div>
+
+            <div class="feature-box">
+                🛠️
+                <h3>Garansi</h3>
+                <p>Garansi mesin dan transmisi hingga 1 tahun.</p>
+            </div>
+
+            <div class="feature-box">
+                ⭐
+                <h3>Pelayanan Terbaik</h3>
+                <p>Konsultasi gratis dengan sales profesional.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+<!-- ================= PAGINATION ================= -->
+
+<div class="pagination">
+
+    <a href="#" class="active">1</a>
+
+    <a href="#">2</a>
+
+    <a href="#">3</a>
+
+    <a href="#">
+        <i class="fa-solid fa-angle-right"></i>
+    </a>
+
+</div>
+
+</section>
+
+<footer>
+
+    <h3>DUNIA MOBIL</h3>
+
+    <p>Dealer mobil terpercaya di Indonesia.</p>
+
+    <p>Lumajang, Jawa Timur</p>
+
+    <p>Telepon : (021) 123-4567</p>
+
+    <hr>
+
+    <div class="footer-bottom">
+
+        © 2026 Dunia Mobil.
+
+    </div>
+
+</footer>
+
+<div class="back-top" id="backTop">
+
+    ↑
+
+</div>
+
+<script src="script.js"></script>
+<link rel="stylesheet" href="css/style.css">
+</body>
+</html>
+</body>
+</html>

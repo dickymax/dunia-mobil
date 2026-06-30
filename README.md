@@ -1,6 +1,6 @@
-# MOTORKU
+# DUNIA MOBIL
 
-Motorku merupakan website jual beli motor bekas maupun baru yang memudahkan penjual dan pembeli melakukan transaksi secara online.
+Dunia Mobil merupakan website penjualan mobil yang memudahkan pembeli melakukan transaksi secara online.
 
 ## Struktur Folder
 
@@ -15,23 +15,21 @@ integration/
 - HTML
 - CSS
 - JavaScript
-- PHP
-- MySQL
 
 ## Dokumentasi
 
 Dokumentasi lengkap tersedia pada folder docs dan dapat diakses melalui GitHub Pages.
 
-# 🏍️ Motorku
+# DUNIA MOBIL
 
-Motorku merupakan website marketplace jual beli motor baru maupun bekas yang dikembangkan sebagai proyek UAS mata kuliah Dokumentasi Proyek Perangkat Lunak.
+Dunia Mobil merupakan website marketplace penjualan mobil baru yang dikembangkan sebagai proyek UAS mata kuliah Dokumentasi Proyek Perangkat Lunak.
 
 ---
 
-## 📁 Struktur Folder
+## Struktur Folder
 
 ```
-motorku
+dunia mobil
 │
 ├── backend
 ├── database
@@ -43,23 +41,22 @@ motorku
 
 ---
 
-## 📌 Teknologi
+## Teknologi
 
 - HTML5
 - CSS3
 - JavaScript
-- PHP
-- MySQL
+  
 
 ---
 
-## 📖 Dokumentasi
+## Dokumentasi
 
 Dokumentasi dapat diakses melalui GitHub Pages.
 
 ---
 
-## 👨‍💻 Developer
+## Developer
 
 Mochammad Dicky Kurniawan
 
